@@ -1,12 +1,11 @@
-#DEFAULT METHOD
-#torch>=2.0.0
-#transformers>=4.30.0
-#accelerate>=0.20.0
-#bitsandbytes>=0.39.0
 
 
 #GGUF METHOD
 huggingface_hub>=0.18.0
 llama-cpp-python>=0.2.20
 
+
+
+langchain>=0.2.0
+langchain-community>=0.2.0
 
